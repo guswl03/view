@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noimageindex, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'unsafe-inline'; img-src blob: data:; font-src blob: data:; worker-src blob:; connect-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>공유 페이지</title>
+  <link rel="icon" href="data:,">
+  <style id="intro">
+    body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;margin:0;color:#20272e;background:#fff}
+    main{display:grid;min-height:91vh;min-height:91svh;place-items:center;padding:0 8vw}
+    section{max-width:28em;line-height:1.7;word-break:keep-all}
+    svg{color:#345a7a;width:32px;height:32px}
+    h1{font-size:clamp(1.4rem,4vw,1.8rem);letter-spacing:-.05em;line-height:1.28;margin:1.1em 0 .55em}
+    p{color:#526275;font-size:1rem;letter-spacing:-.025em;margin:0}
+    button{font:inherit;font-size:.92rem;color:#244968;border:1px solid #bccad7;background:#fff;border-radius:.4em;padding:.4em 1em;margin-top:1.3em;cursor:pointer}
+    button:hover{background:#eef3f7}
+  </style>
+</head>
+<body>
+  <main><section role="status">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="13" width="22" height="16" rx="3"/><path d="M10 13V9a6 6 0 0 1 12 0v4M16 20v3"/></svg>
+    <h1>공유받은 링크로 열어 주세요</h1>
+    <p>주소에 있는 #부터 마지막 글자까지 모두 포함해 주세요.</p>
+    <noscript>이 페이지를 보려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+    <button type="button" hidden>다시 시도</button>
+  </section></main>
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>
